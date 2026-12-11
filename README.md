@@ -5,6 +5,6 @@
  | . \ (_| | | |
  |_|\_\__,_|_|_|
 
- // I create cute mods for minecraft.
+ // I create cute mods and assets for minecraft.
 
 ```
