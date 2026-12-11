@@ -5,6 +5,6 @@
  | . \ (_| | | |
  |_|\_\__,_|_|_|
 
- // @theamazingkali — I create cute mods for minecraft.
- // 3D Voxel Modeling · Texturing · Mod Development
+ // I create cute mods for minecraft.
+
 ```
